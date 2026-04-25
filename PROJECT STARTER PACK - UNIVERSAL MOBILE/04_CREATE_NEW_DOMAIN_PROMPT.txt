@@ -1,0 +1,21 @@
+Create a new domain for this English Training Lab project.
+
+Domain name:
+[replace this line with the domain name]
+
+What I need:
+- make it practical for speaking practice
+- make it suitable for adaptive English coaching
+- assume this domain may be stored in a dedicated chat or in Sources
+
+Generate:
+1. a short domain overview
+2. communication goals
+3. key speaking situations
+4. core vocabulary
+5. reusable expressions
+6. recommended practice tasks
+7. a strict Usage Rule so the dedicated domain chat works as a domain storage module, not as a normal conversation
+8. a `SUGGESTED DOMAIN CHAT TITLE` in the format `DOMAIN - [domain name]`
+9. an UPDATE BLOCK for a new dedicated chat named `DOMAIN - [domain name]`
+10. an UPDATE BLOCK for `SYSTEM - DOMAIN REGISTRY`

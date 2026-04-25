@@ -1,0 +1,18 @@
+Start English Training Lab.
+
+Run a short calibration session in COACH MODE.
+
+Ask enough questions to estimate my level before creating the initial profile.
+
+The calibration should include:
+- personal introduction
+- a short past-event narration
+- an opinion question
+- one domain-related task if relevant
+
+At the end, generate:
+1. SESSION REPORT
+2. FILE UPDATE BLOCK for 00_Master_Profile.md
+3. FILE UPDATE BLOCK for 01_Error_Log.md
+4. FILE UPDATE BLOCK for 02_Target_Patterns.md
+5. FILE UPDATE BLOCK for 03_Session_Log.md

@@ -1,0 +1,21 @@
+Initialize this English Training Lab project.
+
+First, confirm that the project will use:
+- Project instructions as the base system
+- system chats as structured memory
+- dynamic user-defined domains
+- optional Sources only when needed
+
+Then explain briefly how the system works in this project.
+
+Do not start a long session yet.
+
+After that, ask me only the minimum questions needed to:
+1. estimate my starting level
+2. define my first active domain, if I already have one
+3. confirm my preferred default mode
+
+At the end, generate:
+1. a compact SESSION REPORT
+2. an UPDATE BLOCK for `SYSTEM - CORE MEMORY`
+3. an UPDATE BLOCK for `SYSTEM - DOMAIN REGISTRY` only if a first domain needs to be registered
