@@ -1,134 +1,82 @@
-# English Training Lab for ChatGPT Projects
+# English Training Lab
 
-An adaptive English practice system you can install inside your own private ChatGPT Project.
+Un sistema para practicar inglés dentro de tu propio `Project` de ChatGPT.
 
-It is designed to be:
+Está pensado para que cualquier persona pueda usarlo, incluso si no sabe de sistemas ni de programación.
 
-- easy to install
-- mobile-friendly
-- shareable with family and friends
-- flexible across any custom domain
+## ¿Para quién sirve?
 
-Examples of domains:
+Sirve para personas que quieren practicar inglés de forma más organizada y constante.
 
-- aviation
-- bicycle repair
-- psychology
-- human resources
-- cooking and baking
-- sales
-- audiovisual production
+Por ejemplo:
 
-## Recommended Version
+- conversación general
+- aviación
+- cocina y repostería
+- psicología
+- recursos humanos
+- reparación de bicicletas
+- ventas
+- cualquier otro tema que la persona necesite
 
-The recommended package is:
+## ¿Qué hace este sistema?
 
-[`PROJECT STARTER PACK - UNIVERSAL MOBILE`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE)
+Ayuda a que ChatGPT funcione como un entrenador de inglés que:
 
-This version is the most practical one for real-world use because it:
+- recuerda tu progreso dentro del proyecto
+- se adapta a tu nivel
+- corrige sin interrumpir demasiado
+- permite practicar temas específicos
+- ayuda a cerrar cada sesión con un pequeño resumen y actualizaciones
 
-- does not depend on many uploaded files
-- works well on mobile
-- supports dynamic user-defined domains
-- keeps maintenance light
+## Lo más fácil para empezar
 
-## What This System Does
+Si quieres instalarlo de la forma más simple, abre esta guía:
 
-It turns a ChatGPT Project into a structured English training environment with:
+[GUIA_COMPARTIBLE_INSTALACION.pdf](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/GUIA_COMPARTIBLE_INSTALACION.pdf)
 
-- adaptive correction
-- memory across sessions
-- user-defined domains
-- guided session closure
-- lightweight maintenance
+Esa guía está hecha para copiar y pegar todo paso a paso.
 
-The user can start in Spanish or English. The system should guide practice toward English, using Spanish only as temporary support when needed.
+## Instalación rápida
 
-## Best Installation Path
+1. Crea un `Project` nuevo en ChatGPT.
+2. Activa `Project-only memory`.
+3. Sigue la guía PDF.
+4. Pega las instrucciones del proyecto.
+5. Crea los chats de sistema.
+6. Haz la primera configuración.
+7. Empieza a practicar.
 
-If you want to install the system for yourself or share it with someone else, start here:
+## Archivo recomendado para Source
 
-1. Open [`GUIA_COMPARTIBLE_INSTALACION.pdf`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/GUIA_COMPARTIBLE_INSTALACION.pdf)
-2. Follow the steps inside the guide
-3. Paste the Project instructions
-4. Create the required system chats
-5. Optionally upload [`SOURCE - SYSTEM REFERENCE.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/SOURCE%20-%20SYSTEM%20REFERENCE.md) as the single recommended Source file
+Si quieres subir un solo archivo a `Sources`, el recomendado es este:
 
-## Minimum Setup
+[SOURCE - SYSTEM REFERENCE.md](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/SOURCE%20-%20SYSTEM%20REFERENCE.md)
 
-Inside ChatGPT, each user should create:
+No hace falta subir muchos archivos.
 
-- a Project with `Project-only memory`
-- `SYSTEM - CORE MEMORY`
-- `SYSTEM - USER MANUAL`
-- `SYSTEM - DOMAIN REGISTRY`
+## Carpeta principal
 
-Then they can create domain chats only when needed, such as:
+La carpeta más importante del repositorio es:
 
-- `DOMAIN - AVIATION`
-- `DOMAIN - PSYCHOLOGY`
-- `DOMAIN - COOKING AND BAKING`
+[PROJECT STARTER PACK - UNIVERSAL MOBILE](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE)
 
-## Main Files
+Ahí está todo lo necesario para instalar y compartir el sistema.
 
-### Universal starter pack
+## Si quieres entender mejor cómo fue diseñado
 
-- [`README_START_HERE.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/README_START_HERE.md)
-- [`01_PROJECT_INSTRUCTIONS.txt`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/01_PROJECT_INSTRUCTIONS.txt)
-- [`GUIA_COMPARTIBLE_INSTALACION.pdf`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/GUIA_COMPARTIBLE_INSTALACION.pdf)
-- [`SOURCE - SYSTEM REFERENCE.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/SOURCE%20-%20SYSTEM%20REFERENCE.md)
+La explicación más conceptual está aquí:
 
-### System chat templates
+[PROJECT CONCEPT.md](./PROJECT%20CONCEPT.md)
 
-- [`SYSTEM - CORE MEMORY.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/CHATS_TO_CREATE/SYSTEM%20-%20CORE%20MEMORY.md)
-- [`SYSTEM - USER MANUAL.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/CHATS_TO_CREATE/SYSTEM%20-%20USER%20MANUAL.md)
-- [`SYSTEM - DOMAIN REGISTRY.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/CHATS_TO_CREATE/SYSTEM%20-%20DOMAIN%20REGISTRY.md)
-- [`DOMAIN - TEMPLATE.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/CHATS_TO_CREATE/DOMAIN%20-%20TEMPLATE.md)
+## Comando importante
 
-## Repo Structure
-
-`PROJECT STARTER PACK - UNIVERSAL MOBILE`
-
-This is the active, recommended package.
-
-`PROJECT STARTER PACK`
-
-This is an earlier package kept for reference.
-
-`OUTLINE DOCUMENT.md` and root `.md` files
-
-These are working design and draft materials used during development.
-
-## One Recommended Source File
-
-If the user wants extra reinforcement through uploaded files, recommend only this one:
-
-[`SOURCE - SYSTEM REFERENCE.md`](./PROJECT%20STARTER%20PACK%20-%20UNIVERSAL%20MOBILE/SOURCE%20-%20SYSTEM%20REFERENCE.md)
-
-That keeps the setup simple.
-
-## Daily Use
-
-The system is designed so that after most sessions the user only needs to update:
-
-- `SYSTEM - CORE MEMORY`
-
-The fixed closing command is:
+Al terminar una sesión, el comando fijo es:
 
 ```text
 end session
 ```
 
-## Sharing
+## Idea principal
 
-The best way to share this project is:
-
-- share the starter pack
-- let each person create their own private Project
-- let each person define their own domains
-
-Do not share your own personal memory chats as if they were universal.
-
-## Status
-
-This repository is ready to be published as a shareable setup kit for ChatGPT Projects.
+La meta es que cada persona pueda tener su propio sistema privado de práctica de inglés dentro de ChatGPT, con sus propios temas y a su propio ritmo.
